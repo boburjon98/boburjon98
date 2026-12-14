@@ -1,9 +1,9 @@
 ### Bobur Tukhtamurodov
 
-AI / ML engineer. Tashkent.
+AI / ML engineer based in Tashkent.
 
-Mostly computer vision, RAG, and running models on local GPUs. Day job is at the Customs Committee — building things like classification helpers, document tools, and on-prem inference.
+Working with computer vision, retrieval setups, and small language models. Also building little web demos when I need a UI.
 
-**[tukhtamurodov.uz](https://tukhtamurodov.uz)** · [LinkedIn](https://www.linkedin.com/in/bobur-tukhtamurodov-601a45315/)
+[LinkedIn](https://www.linkedin.com/in/bobur-tukhtamurodov-601a45315/) · [tukhtamurodov.uz](https://tukhtamurodov.uz)
 
-Currently poking at small Uzbek-language models and cleaner training pipelines.
+Pinned below are practice repos — web, RAG, agents, deep learning, and skill notes. Not production systems, just examples I use to try ideas.
