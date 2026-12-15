@@ -29,6 +29,7 @@ Practice repos are learning / portfolio pieces — not production systems.
 | [**pose-estimation-demo**](https://boburjon98.github.io/pose-estimation-demo/) | MoveNet · TF.js | [Live](https://boburjon98.github.io/pose-estimation-demo/) · real-time skeleton |
 | [**object-detection-demo**](https://boburjon98.github.io/object-detection-demo/) | COCO-SSD · TF.js | [Live](https://boburjon98.github.io/object-detection-demo/) · webcam detection |
 | [**face-attributes-demo**](https://boburjon98.github.io/face-attributes-demo/) | Human · TF.js | [Live](https://boburjon98.github.io/face-attributes-demo/) · age · sex · race · mood |
+| [**leetcode-mastery**](https://github.com/boburjon98/leetcode-mastery) | Python · patterns | Interview-grade LeetCode by topic |
 | [**rag-playground**](https://github.com/boburjon98/rag-playground) | Python · stdlib | Retrieve → context → answer shape |
 | [**tool-agent**](https://github.com/boburjon98/tool-agent) | Python | Plan → act → observe loop |
 | [**portfolio**](https://tukhtamurodov.uz) | Next.js | [tukhtamurodov.uz](https://tukhtamurodov.uz) |
@@ -67,6 +68,7 @@ Practice repos are learning / portfolio pieces — not production systems.
 | Repo | Notes |
 |------|--------|
 | [fastapi-notes](https://github.com/boburjon98/fastapi-notes) | CRUD API, SQLite, tests, GitHub Actions |
+| [leetcode-mastery](https://github.com/boburjon98/leetcode-mastery) | Pattern roadmap + tested Python solutions |
 | [rag-playground](https://github.com/boburjon98/rag-playground) | TF-overlap retrieval without a vector DB |
 | [tool-agent](https://github.com/boburjon98/tool-agent) | Tiny agentic tool loop |
 | [cnn-quickstart](https://github.com/boburjon98/cnn-quickstart) | Small CNN training on synthetic data |
